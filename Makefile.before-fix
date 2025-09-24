@@ -1,0 +1,1 @@
+PY := $(shell [ -x .venv/bin/python ] && echo .venv/bin/python || command -v python3)

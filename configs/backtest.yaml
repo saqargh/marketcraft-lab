@@ -1,0 +1,8 @@
+seed: 42
+start: 2024-01-01T09:30:00Z
+end: 2024-01-05T16:00:00Z
+symbols: ["AAPL"]
+fee_bps: 1.0
+slippage_k: 5.0
+latency_ticks: 1
+size: 10

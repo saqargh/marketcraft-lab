@@ -1,0 +1,16 @@
+timestamp,ticker,headline,body
+2024-01-01T10:00:00+00:00,AAPL,AAPL beats expectations in Q1,Analysts are optimistic on AAPL.
+2024-01-01T10:30:00+00:00,MSFT,MSFT beats expectations in Q2,Analysts are optimistic on MSFT.
+2024-01-01T11:00:00+00:00,GOOG,GOOG beats expectations in Q3,Analysts are optimistic on GOOG.
+2024-01-02T10:00:00+00:00,AAPL,AAPL beats expectations in Q1,Analysts are optimistic on AAPL.
+2024-01-02T10:30:00+00:00,MSFT,MSFT beats expectations in Q2,Analysts are optimistic on MSFT.
+2024-01-02T11:00:00+00:00,GOOG,GOOG beats expectations in Q3,Analysts are optimistic on GOOG.
+2024-01-03T10:00:00+00:00,AAPL,AAPL beats expectations in Q1,Analysts are optimistic on AAPL.
+2024-01-03T10:30:00+00:00,MSFT,MSFT beats expectations in Q2,Analysts are optimistic on MSFT.
+2024-01-03T11:00:00+00:00,GOOG,GOOG beats expectations in Q3,Analysts are optimistic on GOOG.
+2024-01-04T10:00:00+00:00,AAPL,AAPL beats expectations in Q1,Analysts are optimistic on AAPL.
+2024-01-04T10:30:00+00:00,MSFT,MSFT beats expectations in Q2,Analysts are optimistic on MSFT.
+2024-01-04T11:00:00+00:00,GOOG,GOOG beats expectations in Q3,Analysts are optimistic on GOOG.
+2024-01-05T10:00:00+00:00,AAPL,AAPL beats expectations in Q1,Analysts are optimistic on AAPL.
+2024-01-05T10:30:00+00:00,MSFT,MSFT beats expectations in Q2,Analysts are optimistic on MSFT.
+2024-01-05T11:00:00+00:00,GOOG,GOOG beats expectations in Q3,Analysts are optimistic on GOOG.

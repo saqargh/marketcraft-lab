@@ -1,0 +1,11 @@
+seed: 42
+symbols: ["AAPL", "MSFT", "GOOG"]
+news:
+  raw_csv: data/raw/news.csv
+orderbook:
+  raw_csv: data/raw/l2.csv
+processed:
+  news_parquet: data/processed/news.parquet
+  l2_parquet: data/processed/l2.parquet
+registry:
+  duckdb: data/registry/index.duckdb

@@ -1,0 +1,5 @@
+paper: true
+universe: ["AAPL", "MSFT", "GOOG"]
+max_leverage: 1.0
+whitelist: ["AAPL", "MSFT", "GOOG"]
+restricted_words: ["block", "halt", "ban"]

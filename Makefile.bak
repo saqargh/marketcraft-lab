@@ -1,0 +1,30 @@
+PY := $(shell [ -x .venv/bin/$(PY) ] && echo .venv/bin/$(PY) || command -v $(PY))
+.PHONY: setup seed backtest train ui test lint
+
+PYTHON := $(PY)
+PIP := pip
+PROJECT_DIR := $(shell pwd)
+
+setup:
+	$(PIP) install -U pip
+	$(PIP) install -e .[dev]
+
+seed:
+	$(PYTHON) -m market.simulator.datasets --seed
+
+backtest:
+	$(PYTHON) evals/run_backtest.py --config configs/backtest.yaml
+
+train:
+	$(PYTHON) evals/run_eval.py --episodes 5 --steps-per-episode 128 --seed 42
+
+ui:
+	streamlit run ui/dashboard/app.py
+
+lint:
+	ruff check .
+	ruff format --check .
+
+test:
+	make lint || true
+	$(PY) -m pytest -q
